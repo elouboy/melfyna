@@ -23,6 +23,7 @@
 		},
 		"types": [
 			"./cloudflare-env.d.ts",
+			"./src/types/env.d.ts",
 			"node"
 		]
 	},
